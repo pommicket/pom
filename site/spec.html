@@ -303,8 +303,8 @@ time = 35&nbsp;min
 <p>
 	Although POM does not have a way of specially designating a value as being a list,
 	there is a recommended syntax for encoding them. Specifically, a value can be treated as a list
-	by first splitting it into comma-delimited parts (treating <code>\,</code> as a literal comma
-	in a list entry), then removing any accepted-spaces surrounding list entries.
+	by first splitting it into comma-delimited parts, treating <code>\,</code> as a literal comma
+	in a list entry and <code>\\</code> as a literal backslash, then removing any accepted-spaces surrounding list entries.
 </p>
 <p>
 	List entries may be empty, but if the last entry in a list is empty, it is removed
@@ -348,6 +348,12 @@ time = 35&nbsp;min
 			<td><code></code></td>
 			<td><code></code></td>
 			<td><code></code></td>
+		</tr>
+		<tr>
+			<td><code>escapees = \\,\a,\,</code></td>
+			<td><code>\</code></td>
+			<td><code>\a</code></td>
+			<td><code>,</code></td>
 		</tr>
 	</tbody>
 </table>
