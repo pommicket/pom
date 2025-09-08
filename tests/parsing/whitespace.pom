@@ -1,0 +1,14 @@
+﻿
+#^ byte order marker
+foo1=bar1			 	 
+foo2			=			bar2
+ foo3 = bar3 
+	 [sect] 	
+	 	 foo4	 	= 	bar4 	
+[sect2]	   
+	foo=7
+[]
+hasspc="	 space	 " 
+hasspc2=` 	space 	`	
+nbsp=  n  
+zwsp=​z​
