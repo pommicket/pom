@@ -1,0 +1,20 @@
+title = 'Crème brûlée'
+0-*/_description_/*-0 =`A 'beautiful' crème br\u{FB}l\u{0000e9}e recipe
+that\'s sure to delight your friends!`
+author == `Jean\0\\"P." D'Martingale
+[ingredients.flour]
+	quantity= "100 g"
+	type="all-purpose"
+[ingredients.sugar]
+	quantity		=	   50 g
+	type = "br\x6f\u{77}n"
+[ingrédients]
+	œufs.quantité=3
+	œufs.type = "extra large\,farm fresh\\,free-range"
+[]
+DIRECTIONS.en_CA.version.5 = "
+1. Separate the egg yolks from the \"whites\".
+2. Mix the yolks in a bowl with the sugar.
+…
+59. Enjoy!
+"
