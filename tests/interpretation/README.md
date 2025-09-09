@@ -10,5 +10,5 @@ return an error.
 
 `list.pom` — The keys in this file are in pairs `k.list` and `k.sep`.
 `k.list` is a POM list, and `k.sep` is the concatenation of `x;` for each entry
-`x` in the list (none of the entries have `;` in them, so this representation is
+`x` in the list with no leading/trailing whitespace (none of the entries have `;` in them, so this representation is
 unambiguous).
