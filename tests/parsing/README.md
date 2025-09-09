@@ -1,7 +1,6 @@
 # Parsing tests
 
-These tests only check that key-value pairs are parsed correctly.
-They do not test merging, number/list parsing, or schema validation.
+These tests are for checking that key-value pairs are parsed correctly.
 
 Each test `x` consists of two files, `x.pom` and `x.flat.pom`. These
 files should produce the exact same schema, but `x.flat.pom` is formatted
