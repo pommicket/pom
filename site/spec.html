@@ -493,12 +493,13 @@ and for my.nephews.car.id is String (no schema key matches, so the default of St
 	</li>
 	<li>
 		<code>Float</code> — A floating-point number, written in ordinary decimal
-		(e.g. <code>-1.234</code>, <code>7.</code>, <code>265</code>) or in scientific notation
+		(e.g. <code>-1.234</code>, <code>7.</code>, <code>265</code>) or in C-like scientific notation
 		(e.g. <code>3e5</code>, <code>3.E-5</code>, <code>-3.7e+005</code>).
 		Excessive leading zeroes are not permitted (<code>0.0</code> is allowed, but not <code>00.0</code>).
-		Values which overflow are allowed (e.g. <code>1e999</code>), but NaN and explicit Infinity are not.
+		Values which overflow to ±∞ are allowed (e.g. <code>1e999</code>), but NaN and explicit
+		<code>inf</code>/<code>Infinity</code> are not.
 		White space around the number is not permitted.
-		The decimal point (if one is present) must be preceded by a digit.
+		The decimal point (if one is present) must be preceded and succeeded by digits.
 		A leading <code>+</code> (or, of course, <code>-</code>) is permitted.
 	<li>
 		<code>'</code><i>value</i><code>'</code> —
