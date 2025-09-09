@@ -26,6 +26,7 @@ largest.b = 0x1fffffffffffff
 
 [bad]
 space_three = " 3"
+three_space = "3 "
 leading_zero = 03
 negative = -3
 negative_hex = -0x3

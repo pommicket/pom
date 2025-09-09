@@ -32,6 +32,7 @@ smallest.b = -0x1fffffffffffff
 
 [bad]
 space_three = " 3"
+three_space = "3 "
 leading_zero = 03
 negative_leading_zero = -03
 trailing_dec = 35a
