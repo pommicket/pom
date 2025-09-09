@@ -674,15 +674,18 @@ and for my.nephews.car.id is String (no schema key matches, so the default of St
 		Returns an empty configuration if there are no descendants of <code>key</code> defined.
 	</li>
 	<li>
-		<code>check_against_schema(conf: Configuration, schema: Configuration) -&gt; Configuration</code> (<i>optional</i>)<br>
-		Check that <code>schema</code>
-		is a valid schema and that <code>conf</code> follows it,
-		returning an error with detailed information
-		if not. If successful, returns a configuration with default values filled out.
-	</li>
-	<li>
 		<code>merge(conf_a: Configuration, conf_b: Configuration) -&gt; Configuration</code><br>
 		Returns the result of merging <code>conf_b</code> into <code>conf_a</code>.
+	</li>
+	<li>
+		<code>parse_schema(conf: Configuration) -&gt; Schema</code> (<i>optional</i>)<br>
+		Parse <code>conf</code> as a schema, returning an error if it is invalid.
+	</li>
+	<li>
+		<code>check_against_schema(conf: Configuration, schema: Schema) -&gt; Configuration</code> (<i>optional</i>)<br>
+		Check <code>conf</code> follows <code>schema</code>,
+		returning an error with detailed information
+		if not. If successful, returns a configuration with default values filled out.
 	</li>
 </ul>
 
