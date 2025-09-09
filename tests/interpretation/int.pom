@@ -24,11 +24,11 @@ hex.b = 74751
 negative_hex.a = -0Xfade
 negative_hex.b = -64222
 
-largest.a = 9223372036854775807
-largest.b = 0x7fffffffffffffff
+largest.a = 9007199254740991
+largest.b = 0x1fffffffffffff
 
-smallest.a = -9223372036854775807
-smallest.b = -0x7fffffffffffffff
+smallest.a = -9007199254740991
+smallest.b = -0x1fffffffffffff
 
 [bad]
 space_three = " 3"
@@ -41,7 +41,9 @@ multi_sign = -+3
 multi_sign2 = +-3
 multi_sign3 = ++3
 multi_sign4 = --3
-too_large = 9223372036854775808
-too_large_hex = 0x8000000000000000
-too_small = -9223372036854775808
-too_small_hex = -0x8000000000000000
+too_large = 9007199254740992
+too_large_hex = 0x20000000000000
+much_too_large = 9999999999999999
+too_small = -9007199254740992
+too_small_hex = -0x20000000000000
+much_too_small = -9999999999999999

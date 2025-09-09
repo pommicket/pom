@@ -470,23 +470,29 @@ and for my.nephews.car.id is String (no schema key matches, so the default of St
 	<li><code>String</code> — accepts any value</li>
 	<li><code>None</code> — accepts an unset value (special—see below)</li>
 	<li><code>Empty</code> — accepts an empty value</li>
-	<li><code>Bool</code> — accepts <code>true</code>, <code>on</code>, <code>yes</code>,
-		<code>false</code>, <code>off</code>, <code>no</code> (case- and white space- sensitive).</li>
-	<li><code>UInt</code> — accepts any unsigned integer strictly less than 2<sup>63</sup>,
+	<li>
+		<code>Bool</code> — accepts <code>true</code>, <code>on</code>, <code>yes</code>,
+		<code>false</code>, <code>off</code>, <code>no</code> (case- and white space- sensitive).
+	</li>
+	<li>
+		<code>UInt</code> — accepts any unsigned integer strictly less than 2<sup>53</sup>,
 		written in decimal or <code>0x</code> or <code>0X</code>-prefixed hexadecimal.
 		A leading <code>+</code> is permitted, but <code>-0</code> is not.
 		Leading zeroes are not permitted for decimal integers.
 		White space around the integer is not permitted.
-		Only 63 bits are allowed to support languages (Java) with no 64-bit unsigned integers.</li>
-	<li><code>Int</code> — accepts any (two’s complement) signed integer whose absolute value
-		is strictly less than 2<sup>63</sup>
-		(NB: <code>INT64_MIN</code>/−2<sup>63</sup> is not allowed),
-		written in decimal or <code>0x</code> or <code>0X</code>-prefixed hexadecimal.
+		Only 53 bits are allowed to support languages (JavaScript) with
+		a double type, but no 64-bit integer type.
+	</li>
+	<li>
+		<code>Int</code> — accepts any signed integer whose absolute value
+		is strictly less than 2<sup>53</sup>, written in decimal or
+		<code>0x</code> or <code>0X</code>-prefixed hexadecimal.
 		Leading zeroes are not permitted for decimal integers.
 		White space around the integer is not permitted.
-		A leading <code>+</code> (or, of course, <code>-</code>) is permitted.</li>
-	<li><code>Float</code> —
-		A floating-point number, written in ordinary decimal
+		A leading <code>+</code> (or, of course, <code>-</code>) is permitted.
+	</li>
+	<li>
+		<code>Float</code> — A floating-point number, written in ordinary decimal
 		(e.g. <code>-1.234</code>, <code>7.</code>, <code>265</code>) or in scientific notation
 		(e.g. <code>3e5</code>, <code>3.E-5</code>, <code>-3.7e+5</code>).
 		Excessive leading zeroes are not permitted (<code>0.0</code> is allowed, but not <code>00.0</code>).
@@ -633,7 +639,7 @@ and for my.nephews.car.id is String (no schema key matches, so the default of St
 		<code>get_int(conf: Configuration, key: String) -&gt; Optional&lt;Int&gt;</code><br>
 		<code>get_int_or_default(conf: Configuration, key: String, default: Int) -&gt; Int</code><br>
 		Get value associated with <code>key</code>,
-		if any exists, and parse it as a signed 64-bit integer,
+		if any exists, and parse it as a signed integer,
 		following the <code>Int</code> schema type described above
 		(returning <code>default</code> if the key doesn’t exist).
 		Returns an error if the key exists but its value is not a valid signed 64-bit integer.
@@ -642,7 +648,7 @@ and for my.nephews.car.id is String (no schema key matches, so the default of St
 		<code>get_uint(conf: Configuration, key: String) -&gt; Optional&lt;UInt&gt;</code><br>
 		<code>get_uint_or_default(conf: Configuration, key: String, default: UInt) -&gt; UInt</code><br>
 		Get value associated with <code>key</code>, if any exists,
-		and parse it as an unsigned 63-bit [sic] integer,
+		and parse it as an unsigned integer,
 		following the <code>UInt</code> schema type described above
 		(returning <code>default</code> if the key doesn’t exist).
 		Returns an error if the key exists but its value is not a valid unsigned 63-bit integer.
