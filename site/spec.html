@@ -542,10 +542,10 @@ and for my.nephews.car.id is Any (no schema key matches, so the default is used)
 </p>
 <h3><code>min</code>, <code>max</code> rules</h3>
 <p>
-	This schema key’s value sets the minimum/maximum value for the key’s value.
-	This may only be set if <code>type</code> explicitly allows numeric values
-	(i.e. it contains a type <code>Int</code>/<code>UInt</code>/<code>Float</code>).
-	The value must be a valid <code>Float</code> (may contain a decimal even if the type is just <code>Int</code>).
+	This schema key’s value must be a valid <code>Float</code> as described above.
+	It sets the minimum/maximum value for configuration keys’ values.
+	It only applies if the configuration key’s value
+	can be parsed as a <code>Float</code>.
 </p>
 <h3><code>maxlength</code> rule</h3>
 <p>
