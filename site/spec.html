@@ -417,13 +417,15 @@ time = 35&nbsp;min
 </p>
 <ul>
 	<li>
-		<code>load(file: File) -&gt; Configuration</code><br>
+		<code>load(filename: String, file: File) -&gt; Configuration</code><br>
 		Load a configuration from a file.
+		(<code>filename</code> is used for reporting error locations.)
 	</li>
 	<li>
-		<code>load_string(string: String) -&gt; Configuration</code><br>
+		<code>load_string(filename: String, string: String) -&gt; Configuration</code><br>
 		Load a configuration from a string
 		(may be overloaded with <code>load</code> if language supports it).
+		(<code>filename</code> is used for reporting error locations.)
 	</li>
 	<li>
 		<code>load_path(path: String) -&gt; Configuration</code><br>
