@@ -9,7 +9,10 @@ empties.list = ,,,
 empties.sep = ;;;
 escapees.list = \\,\a,\,
 escapees.sep = \;\a;,;
-
+nls.list = "a,
+	b,
+	c"
+nls.sep = a;b;c;
 
 empty.list =
 empty.sep =
