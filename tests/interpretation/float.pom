@@ -43,3 +43,4 @@ NaN = NaN
 Infinity = Infinity
 terminal_dot = 8.
 dot_followed_by_e = 8.e3
+empty =

@@ -38,3 +38,4 @@ too_large = 9007199254740992
 too_large_hex = 0x20000000000000
 much_too_large = 9999999999999999
 negative_zero = -0
+empty =

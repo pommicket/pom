@@ -48,3 +48,4 @@ much_too_large = 9999999999999999
 too_small = -9007199254740992
 too_small_hex = -0x20000000000000
 much_too_small = -9999999999999999
+empty =
