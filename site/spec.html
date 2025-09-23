@@ -456,8 +456,11 @@ time = 35&nbsp;min
 		Useful for reporting invalid values.
 		If a key <i>k</i> isn’t given a value in the configuration, but a key of the form
 		<i>k</i><code>.</code><i>j</i> is, then the
-		location of the definition of an arbitrary such key
-		should be considered the location of <i>k</i>.
+		location of the definition of the earliest such key
+		should be considered the location of <i>k</i>. Here “earliest” means having
+		the least line number; when there are keys from multiple files to consider
+		(as may be the case in merged configurations),
+		which one is earliest is determined arbitrarily.
 	</li>
 	<li>
 		<code>get(conf: Configuration, key: String) -&gt; Optional&lt;String&gt;</code><br>
